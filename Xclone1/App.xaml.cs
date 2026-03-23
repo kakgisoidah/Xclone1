@@ -9,7 +9,7 @@ namespace Xclone1
         {
             InitializeComponent();
 
-            MainPage = new SplashPage();  
+            MainPage = new NotificationsPage();  
         }
 
     }

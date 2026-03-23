@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Xclone1.Pages.HomePage"
+             Title="HomePage">
+
+
+    
+        <ScrollView>
+
+            <VerticalStackLayout Spacing="15" Padding="10">
+
+                <!-- Top Logo -->
+                <Label
+                Text="𝕏"
+                FontSize="30"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"/>
+
+
+                <!-- TWEET 1 -->
+                <Grid ColumnDefinitions="50,*" Padding="10">
+
+                    <Image
+                    Source="avatar.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Trish @trish_xD"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="Built a tiny HTTP server in C++ with Boost.Asio"/>
+
+                    <HorizontalStackLayout Spacing="30">
+
+                        <Button
+                         Text="💬"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="🔁"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                          Text="❤️"
+                          FontSize="18"
+                          BackgroundColor="Transparent"/>
+                    </HorizontalStackLayout>
+
+
+                </VerticalStackLayout>
+
+                </Grid>
+
+
+                <!-- TWEET 2 -->
+                <Grid ColumnDefinitions="50,*" Padding="10">
+
+                    <Image
+                    Source="bearded.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Bailey @baileydev"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="Today's goals: auth, session api, boomer list view."/>
+
+
+                    <HorizontalStackLayout Spacing="30">
+
+                        <Button
+                         Text="💬"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="🔁"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="❤️"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+
+                </Grid>
+
+
+                <!-- TWEET 3 -->
+                <Grid ColumnDefinitions="50,*" Padding="10">
+
+                    <Image
+                    Source="business.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="SudoX7"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="I made a web server in C using sockets and learned a lot."/>
+
+                    <HorizontalStackLayout Spacing="30">
+
+                        <Button
+                         Text="💬"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="🔁"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="❤️"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+                    
+
+                </Grid>
+                
+            <!--TWEET 4-->
+            <Grid ColumnDefinitions="50,*" Padding="10">
+
+                <Image
+                 Source="profile.png"
+                 HeightRequest="40"
+                 WidthRequest="40"/>
+
+                <VerticalStackLayout Grid.Column="1">
+
+                    <Label
+                     Text="Shirindi"
+                     FontAttributes="Bold"/>
+
+                    <Label
+                     Text="Is the code running or are you running?."/>
+
+                    <HorizontalStackLayout Spacing="30">
+
+                        <Button
+                         Text="💬"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="🔁"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                        <Button
+                         Text="❤️"
+                         FontSize="18"
+                         BackgroundColor="Transparent"/>
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+
+            </Grid>
+
+            <!-- Floating Tweet Button -->
+            <Button
+             Text="+"
+             FontSize="28"
+             TextColor="White"
+             BackgroundColor="#1DA1F2"
+             WidthRequest="60"
+             HeightRequest="60"
+             CornerRadius="30"
+             HorizontalOptions="End"
+             VerticalOptions="End"
+             Margin="20"
+             Clicked="Button_Clicked"/>
+
+
+            <Grid Grid.Row="1"
+             BackgroundColor="#F5F5F5"
+             Padding="10"
+             ColumnDefinitions="*,*,*,*">
+
+                <ImageButton
+                 Source="home.png"
+                 BackgroundColor="Transparent"
+                 HeightRequest="25"/>
+
+                <ImageButton
+                 Source="search.png"
+                 Grid.Column="1"
+                 BackgroundColor="Transparent"
+                 HeightRequest="25"/>
+
+                <ImageButton
+                 Source="bell.png"
+                 Grid.Column="2"
+                 BackgroundColor="Transparent"
+                 HeightRequest="25"/>
+
+                <ImageButton
+                 Source="envelope.png"
+                 Grid.Column="3"
+                 BackgroundColor="Transparent"
+                 HeightRequest="25"/>
+
+            </Grid>
+
+
+
+
+        </VerticalStackLayout>
+
+        </ScrollView>
+
+ 
+
+
+
+
+
+
+</ContentPage>

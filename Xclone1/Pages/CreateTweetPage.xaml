@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Xclone1.Pages.CreateTweetPage"
+             Title="CreateTweetPage">
+
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Editor
+             x:Name="TweetEditor"
+             Placeholder="What's happening?"
+             MaxLength="280"
+             HeightRequest="120"/>
+
+            <Button
+           Text="Post"
+           BackgroundColor="Black"
+           Clicked="Button_Clicked"/>
+
+        </VerticalStackLayout>
+
+    
+
+</ContentPage>

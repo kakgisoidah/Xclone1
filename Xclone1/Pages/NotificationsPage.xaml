@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Xclone1.Pages.NotificationsPage"
+             Title="NotificationsPage">
+
+
+
+        <ScrollView>
+
+            <VerticalStackLayout Padding="10" Spacing="20">
+
+                <!-- Page Title -->
+                <Label
+                Text="Notifications"
+                FontSize="26"
+                FontAttributes="Bold"/>
+
+
+                <!-- Notification 1 -->
+                <Grid ColumnDefinitions="50,*">
+
+                    <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Bailey liked your tweet"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="Built a tiny HTTP server in C++"
+                        FontSize="13"
+                        TextColor="Gray"/>
+
+                    </VerticalStackLayout>
+
+                </Grid>
+
+
+                <!-- Notification 2 -->
+                <Grid ColumnDefinitions="50,*">
+
+                    <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Trish followed you"
+                        FontAttributes="Bold"/>
+
+                    </VerticalStackLayout>
+
+                </Grid>
+
+
+                <!-- Notification 3 -->
+                <Grid ColumnDefinitions="50,*">
+
+                    <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="SudoX7 retweeted your post"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="I made a web server in C using sockets"
+                        FontSize="13"
+                        TextColor="Gray"/>
+
+                    </VerticalStackLayout>
+
+                </Grid>
+
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+    
+
+</ContentPage>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Xclone1.Pages.ProfilePage"
+             Title="ProfilePage">
+
+        <ScrollView>
+
+            <VerticalStackLayout>
+
+                <!-- Cover Photo -->
+                <Image
+                Source="cover.jpg"
+                HeightRequest="150"
+                Aspect="AspectFill"/>
+
+                <!-- Profile Picture -->
+                <Image
+                Source="dotnet_bot.png"
+                HeightRequest="90"
+                WidthRequest="90"
+                Margin="10,-40,0,0"/>
+
+                <!-- Name -->
+                <Label
+                Text="Trish"
+                FontSize="22"
+                FontAttributes="Bold"
+                Margin="10,0,0,0"/>
+
+                <!-- Username -->
+                <Label
+                Text="@trish_xD"
+                TextColor="Gray"
+                Margin="10,0,0,0"/>
+
+                <!-- Bio -->
+                <Label
+                Text="Developer • Learning .NET MAUI • Building my own Twitter clone"
+                Margin="10,10,10,0"/>
+
+                <!-- Followers -->
+                <HorizontalStackLayout Margin="10,10,0,0" Spacing="20">
+
+                    <Label>
+                        <Label.FormattedText>
+                            <FormattedString>
+                                <Span Text="120 " FontAttributes="Bold"/>
+                                <Span Text="Following"/>
+                            </FormattedString>
+                        </Label.FormattedText>
+                    </Label>
+
+                    <Label>
+                        <Label.FormattedText>
+                            <FormattedString>
+                                <Span Text="85 " FontAttributes="Bold"/>
+                                <Span Text="Followers"/>
+                            </FormattedString>
+                        </Label.FormattedText>
+                    </Label>
+
+                </HorizontalStackLayout>
+
+                <!-- Divider -->
+                <BoxView HeightRequest="1" BackgroundColor="#E0E0E0" Margin="0,15"/>
+
+
+                <!-- User Tweet 1 -->
+                <Grid ColumnDefinitions="50,*" Padding="10">
+
+                    <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Trish @trish_xD"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="Building my own Twitter clone using .NET MAUI 🚀"/>
+
+                    </VerticalStackLayout>
+
+                </Grid>
+
+
+                <!-- User Tweet 2 -->
+                <Grid ColumnDefinitions="50,*" Padding="10">
+
+                    <Image
+                    Source="dotnet_bot.png"
+                    HeightRequest="40"
+                    WidthRequest="40"/>
+
+                    <VerticalStackLayout Grid.Column="1">
+
+                        <Label
+                        Text="Trish @trish_xD"
+                        FontAttributes="Bold"/>
+
+                        <Label
+                        Text="Learning how to design UI layouts today."/>
+
+                    </VerticalStackLayout>
+
+                </Grid>
+
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+   
+
+</ContentPage>

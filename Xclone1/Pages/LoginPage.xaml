@@ -2,28 +2,126 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Xclone1.Pages.LoginPage"
-             Title="LoginPage">
-    <VerticalStackLayout>
+             Title="LoginPage"
+             BackgroundColor="White">
 
-        <Image
-          Source="xlogo.png"
-          HeightRequest="60"
-          HorizontalOptions="Center"/>
 
-        <Entry Placeholder="Username"/>
 
-        <Entry Placeholder="Password"
-               IsPassword="True"/>
+   
+        <Grid RowDefinitions="Auto,*,Auto">
 
-        <Button
-          Text="Log in"
-          BackgroundColor="#1DA1F2"
-          TextColor="White"
-          Clicked="Button_Clicked"/>
+            <!-- X Logo -->
 
-        <Button
-        Text="Create account"
-        Clicked="Button_Clicked_1"/>
-        
-    </VerticalStackLayout>
+            <Image
+             Source="xlogo.png"
+             HeightRequest="40"
+             HorizontalOptions="Center"
+             Margin="0,40,0,0"/>
+
+            <!-- Main Text -->
+
+            <VerticalStackLayout
+             Grid.Row="1"
+             Padding="30"
+             Spacing="25">
+
+                <Label
+                 Text="See what’s happening in the world right now."
+                 FontSize="30"
+                 FontAttributes="Bold"
+                 TextColor="Black"/>
+
+                <!-- Google Button -->
+
+                <Button
+                 Text="Continue with Google"
+                 BackgroundColor="White"
+                 TextColor="Black"
+                 BorderColor="Gray"
+                 BorderWidth="1"
+                 CornerRadius="30"
+                 HeightRequest="50"
+                 ImageSource="google.png"
+                 Clicked="Button_Clicked"/>
+
+                <!-- Divider -->
+
+                <Grid ColumnDefinitions="*,Auto,*">
+
+                    <BoxView HeightRequest="1"
+                      BackgroundColor="#E1E8ED"
+                      VerticalOptions="Center"/>
+
+                    <Label
+                     Grid.Column="1"
+                     Text="or"
+                     TextColor="Gray"
+                     Margin="10,0"/>
+
+                    <BoxView Grid.Column="2"
+                            HeightRequest="1"
+                            BackgroundColor="#E1E8ED"
+                            VerticalOptions="Center"/>
+
+                </Grid>
+
+                <!-- Create Account Button -->
+
+                <Button
+                 Text="Create account"
+                 BackgroundColor="Black"
+                 TextColor="White"
+                 CornerRadius="30"
+                 HeightRequest="55"
+                 Clicked="Button_Clicked_1"/>
+
+                <!-- Terms -->
+
+                <Label
+                 FontSize="12"
+                 TextColor="Gray">
+
+                    <Label.FormattedText>
+
+                        <FormattedString>
+
+                            <Span Text="By signing up, you agree to our " />
+
+                            <Span Text="Terms"
+                             TextColor="#1DA1F2"/>
+
+                            <Span Text=", Privacy Policy and Cookie Use." />
+
+                        </FormattedString>
+
+                    </Label.FormattedText>
+
+                </Label>
+
+            </VerticalStackLayout>
+
+            <!-- Bottom Login -->
+
+            <HorizontalStackLayout
+             Grid.Row="2"
+             HorizontalOptions="Center"
+             Margin="0,20">
+
+                <Label
+                   Text="Have an account already? "
+                   TextColor="Gray"/>
+
+                <Label
+                 Text="Log in"
+                 TextColor="#1DA1F2"
+                 FontAttributes="Bold"/>
+
+            </HorizontalStackLayout>
+
+        </Grid>
+
+    
+
+
+
 </ContentPage>
