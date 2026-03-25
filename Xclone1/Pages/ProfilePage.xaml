@@ -10,27 +10,27 @@
 
                 <!-- Cover Photo -->
                 <Image
-                Source="cover.jpg"
+                Source=""
                 HeightRequest="150"
                 Aspect="AspectFill"/>
 
                 <!-- Profile Picture -->
                 <Image
-                Source="dotnet_bot.png"
+                Source="lady.png"
                 HeightRequest="90"
                 WidthRequest="90"
                 Margin="10,-40,0,0"/>
 
                 <!-- Name -->
                 <Label
-                Text="Trish"
+                Text="kakgiso"
                 FontSize="22"
                 FontAttributes="Bold"
                 Margin="10,0,0,0"/>
 
                 <!-- Username -->
                 <Label
-                Text="@trish_xD"
+                Text="@Kg_xD"
                 TextColor="Gray"
                 Margin="10,0,0,0"/>
 
@@ -70,7 +70,7 @@
                 <Grid ColumnDefinitions="50,*" Padding="10">
 
                     <Image
-                    Source="dotnet_bot.png"
+                    Source="lady.png"
                     HeightRequest="40"
                     WidthRequest="40"/>
 
@@ -92,7 +92,7 @@
                 <Grid ColumnDefinitions="50,*" Padding="10">
 
                     <Image
-                    Source="dotnet_bot.png"
+                    Source="lady.png"
                     HeightRequest="40"
                     WidthRequest="40"/>
 

@@ -8,8 +8,11 @@ namespace Xclone1
         public App()
         {
             InitializeComponent();
+        }
 
-            MainPage = new SplashPage();  
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+            return new Window(new AppShell());
         }
 
     }

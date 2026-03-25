@@ -21,7 +21,7 @@
                 <Grid ColumnDefinitions="50,*">
 
                     <Image
-                    Source="dotnet_bot.png"
+                    Source="avatar.png"
                     HeightRequest="40"
                     WidthRequest="40"/>
 
@@ -45,7 +45,7 @@
                 <Grid ColumnDefinitions="50,*">
 
                     <Image
-                    Source="dotnet_bot.png"
+                    Source="bearded.png"
                     HeightRequest="40"
                     WidthRequest="40"/>
 
@@ -64,7 +64,7 @@
                 <Grid ColumnDefinitions="50,*">
 
                     <Image
-                    Source="dotnet_bot.png"
+                    Source="business.png"
                     HeightRequest="40"
                     WidthRequest="40"/>
 

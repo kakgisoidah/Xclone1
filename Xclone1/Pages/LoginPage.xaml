@@ -3,12 +3,15 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Xclone1.Pages.LoginPage"
              Title="LoginPage"
-             BackgroundColor="White">
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False">
 
 
 
    
         <Grid RowDefinitions="Auto,*,Auto">
+            
+            
 
             <!-- X Logo -->
 

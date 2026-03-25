@@ -4,11 +4,42 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:Xclone1"
+    xmlns:pages="clr-namespace:Xclone1.Pages"
     Title="Xclone1">
 
+  
     <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    Title="LoginPage"
+    ContentTemplate="{DataTemplate pages:LoginPage}"
+    Route="LoginPage" />
+
+    <ShellContent
+    Title="HomePage"
+    ContentTemplate="{DataTemplate pages:HomePage}"
+    Route="HomePage" />
+    
+    <ShellContent
+    Title="RegisterPage"
+    ContentTemplate="{DataTemplate pages:RegisterPage}"
+    Route="RegisterPage" />
+
+    <ShellContent
+    Title="CreateTweetPage"
+    ContentTemplate="{DataTemplate pages:CreateTweetPage}"
+    Route="CreateTweetPage" />
+
+    <ShellContent
+    Title="ProfilePage"
+    ContentTemplate="{DataTemplate pages:ProfilePage}"
+    Route="ProfilePage" />
+
+    <ShellContent
+    Title="NotificationsPage"
+    ContentTemplate="{DataTemplate pages:NotificationsPage}"
+    Route="NotificationsPage" />
+
+
+
+
 
 </Shell>
